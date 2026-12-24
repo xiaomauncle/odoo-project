@@ -1,0 +1,47 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* project_task_closed
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"PO-Revision-Date: 2026-12-24 00:00+0000\n"
+"Last-Translator: Vertelab localization\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: project_task_closed
+#: model:ir.module.module,description:base.module_project_task_closed
+msgid ""
+"\n"
+"Task Close\n"
+"==========\n"
+"\n"
+"    Marks task stages as closed for use by project modules.\n"
+"\n"
+"    Features:\n"
+"\n"
+"        - UI Integration: Extends 1 view(s) in the Odoo interface.\n"
+"        - Task closed status remains based on the Odoo task state.\n"
+"    "
+msgstr ""
+"\n"
+"支持将项目任务阶段标记为已关闭，并扩展相应界面。任务本身是否关闭仍由 Odoo 的任务状态决定。"
+
+#. module: project_task_closed
+#: model:ir.model.fields,field_description:project_task_closed.field_project_task_type__is_closed
+msgid "Closed"
+msgstr "已关闭"
+
+#. module: project_task_closed
+#: model:ir.module.module,summary:base.module_project_task_closed
+msgid "Marks project task stages as closed."
+msgstr "将项目任务阶段标记为已关闭。"
+
+#. module: project_task_closed
+#: model:ir.module.module,shortdesc:base.module_project_task_closed
+msgid "Project: Task Close"
+msgstr "项目：任务关闭"
